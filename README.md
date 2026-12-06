@@ -1,7 +1,7 @@
 # Two-model Three.js miner
 
-The opening draft and the later rewrites use different models, both reached through the competition witness.
-Gated rounds bring the renders closer to the image, and a final step tilts the module to the photo's elevation.
+The opening draft and the later rewrites use different models through the competition witness: full rewrites first, then
+patch rounds that keep a change only when the renders get closer, and a final step tilts the module to the photo's elevation.
 When the photo shows a low object from above, the chosen module is pitched toward the camera before it is handed back
 (renders only, no model calls; `miner404/tilt.py`).
 
